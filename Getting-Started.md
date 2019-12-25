@@ -24,7 +24,14 @@ In order to add the session, just type the name of the session which could be an
 
 Using the same procedure you can add as many sessions as required.
 
-Right click on the sessions's listbox would allow you to delete, copy, moveup or movedown, or load parameters for previously saved measurements. 
+Right click on the sessions's list box would allow you to:
+* Delete 
+* Copy
+* Paste
+* Moveup
+* Movedown
+
+Any particular session
 
 BEST Toolbox has integrated session management in its workflow. This reason behind this module of session management is to keep the data per subject as much consolidated as possible. For an instance, if an experiment requires the same subject to undergo through three different sessions (either on different days or different kind of interventions), then with this session management tool of BEST Toolbox, the data collection process would remain consolidated and would also facilitate the within subject analysis on the go. 
 
