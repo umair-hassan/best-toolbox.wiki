@@ -8,6 +8,7 @@ Along with its many technical abilities, the toolbox features a state-of-the-art
 BEST Toolbox is currently optimized for BOSS Box (BlindSight, DE), a data processing and control system implemented as Simulink© Real-Time model on a high performance computer system receiving a digital real-time data stream from an EEG system such such as: 
 * NeurOne TESLA (Bittium, FL)
 * actiCHamp Plus (BrainProducts, DE) 
+
 Additionaly a native implementation of following buffers is also part of the toolbox
 * FieldTrip Real-Time Buffer
 
