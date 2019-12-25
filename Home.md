@@ -1,4 +1,4 @@
-Brain Electrophysiological recording and STimulation (**BEST**) Toolbox, is a MATLAB based open source software that interfaces with a wide variety of EEG, EMG, TMS and other stimulating devices, and allows to run flexibly configured but fully automated closed-loop protocols.
+**B**rain **E**lectrophysiological recording and **ST**imulation (**BEST**) Toolbox, is a MATLAB based open source software that interfaces with a wide variety of EEG, EMG, TMS and other stimulating devices, and allows to run flexibly configured but fully automated closed-loop protocols.
 
 BEST Toolbox allows user to run customized Brain Stimulation experiments including basic measures of cortical excitability such as motor hotspot search, motor threshold hunting, motor evoked potential (MEP) and TMS-evoked EEG potential (TEP) measurements, estimation of stimulus-response curves, rTMS intervention protocols, etc., and since recently also real-time EEG-triggered stimulation.
 
