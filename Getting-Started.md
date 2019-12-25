@@ -47,11 +47,11 @@ In order to add the measurements (which are ineffective all the basic functions 
 * rTMS Interventions
 * resting-state EEG Analysis
 
-Then click on the + button on the right to the "Select Measure" field so that it will get entered in a listbox available below. 
+Then click on the + button on the right to the "Select Measure" field so that it will get entered in a list box available below. 
 
 -Using the same procedure you can add as many sessions as required.
 
--Right click on the sessions's list box would allow you to:
+-Right click on the Protocol's list box would allow you to:
 * Delete 
 * Copy
 * Paste
