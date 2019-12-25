@@ -12,7 +12,8 @@ BEST Toolbox is currently optimized for BOSS Box (BlindSight, DE), a data proces
 Additionaly a native implementation of following buffers is also part of the toolbox
 * FieldTrip Real-Time Buffer
 
-Input Devices### 
+Input Devices###
+ 
 The BOSS Box and FieldTrip real-time buffer in turn allows the BEST Toolbox to interface with a wide variety of hardware and streaming platforms. Including but not limited to followings:
 * Java 
 * Python 
@@ -40,6 +41,7 @@ The BOSS Box and FieldTrip real-time buffer in turn allows the BEST Toolbox to i
 The details about implementation of FieldTrip real-time buffer can be found [here ](http://www.fieldtriptoolbox.org/development/realtime/implementation/).
 
 Output Devices### 
+
 BEST Toolbox integerates MAGIC toolbox in order to control and interact directly with TMS devices such as:
 * MagVenture
 * MagStim
