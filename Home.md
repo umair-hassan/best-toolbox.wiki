@@ -50,4 +50,3 @@ BEST Toolbox integerates MAGIC toolbox in order to control and interact directly
 
 In addition, it can also trigger any stimulation devices that can receive a TTL input trigger. 
 
-Tags: `MEP` `EEG` `EMG` `EEGTMS` `TMS` `TACS` `TDCS` IOC, TEP, Motor Threshold, Motor Hotspot, rTMS, SRCurves, Input Output Curves, Stimulus Response Curves, Non-Invasive Brain Stimulation (NIBS), closed-loop Brain Stimulation, Brain State Dependent Brain Stimulation.
