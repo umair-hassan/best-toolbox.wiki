@@ -1,5 +1,5 @@
 # Overview
-This section is divided into following sections:
+This section is divided into following sub-sections:
 * Launching BEST Toolbox
 * Adding Experiment & Subject
 * Adding Sessions
