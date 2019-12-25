@@ -42,7 +42,7 @@ The details about implementation of FieldTrip real-time buffer can be found [her
 
 ### Output Devices 
 
-BEST Toolbox integerates MAGIC toolbox in order to control and interact directly with TMS devices such as:
+BEST Toolbox is integrated with MAGIC toolbox in order to control and interact directly with TMS devices such as:
 * MagVenture
 * MagStim
 * BiStim
