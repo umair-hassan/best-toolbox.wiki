@@ -1,2 +1,2 @@
-# Home
-# Download & Setup
+## Home
+## Download & Setup
