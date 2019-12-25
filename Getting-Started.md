@@ -59,7 +59,7 @@ Then click on the + button on the right to the "Select Measure" field so that it
 * Movedown
 * Load Results (if previous results are available)
 
-any particular session.
+any particular measure.
 
 ## Summary
 Once the Experiment, Subject Code, Sessions and Measures are populated the GUI will look like as following figure. The selected session and measurement is highlighted in blue color and their stimulation or experimental parameters to be filled in by user are shown on the right panel. 
