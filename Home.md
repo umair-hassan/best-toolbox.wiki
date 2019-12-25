@@ -37,4 +37,4 @@ The FieldTrip real-time buffer in turn allows the BEST Toolbox to interface with
 
 The details about implementation of FieldTrip real-time buffer can be found [here ](http://www.fieldtriptoolbox.org/development/realtime/implementation/).
 
-Tags: `MEP`, `EEG`, EMG, EEGTMS, TMS, TACS, TDCS, IOC, TEP, Motor Threshold, Motor Hotspot, rTMS, SRCurves, Input Output Curves, Stimulus Response Curves, Non-Invasive Brain Stimulation (NIBS), closed-loop Brain Stimulation, Brain State Dependent Brain Stimulation.
+Tags: `MEP` `EEG` `EMG` `EEGTMS` `TMS` `TACS` `TDCS` IOC, TEP, Motor Threshold, Motor Hotspot, rTMS, SRCurves, Input Output Curves, Stimulus Response Curves, Non-Invasive Brain Stimulation (NIBS), closed-loop Brain Stimulation, Brain State Dependent Brain Stimulation.
