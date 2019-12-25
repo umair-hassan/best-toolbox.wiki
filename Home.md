@@ -12,13 +12,14 @@ BEST Toolbox is currently optimized for BOSS Box (BlindSight, DE), a data proces
 Additionaly a native implementation of following buffers is also part of the toolbox
 * FieldTrip Real-Time Buffer
 
-***
-The FieldTrip real-time buffer in turn allows the BEST Toolbox to interface with a wide variety of hardware and streaming platforms. Including but not limited to followings:
+Input Devices### 
+The BOSS Box and FieldTrip real-time buffer in turn allows the BEST Toolbox to interface with a wide variety of hardware and streaming platforms. Including but not limited to followings:
 * Java 
 * Python 
 * Arduino 
 * BCI2000 includes the FieldTripBuffer and the FieldTripBufferSource modules
-* BrainVision 
+* BrainVision
+* NeurOne TESLA
 * BrainStream 
 * ANT NeuroSDK
 * Artinis Medical Systems (NIRS)
@@ -37,5 +38,14 @@ The FieldTrip real-time buffer in turn allows the BEST Toolbox to interface with
 * TOBI
 
 The details about implementation of FieldTrip real-time buffer can be found [here ](http://www.fieldtriptoolbox.org/development/realtime/implementation/).
+
+Output Devices### 
+BEST Toolbox integerates MAGIC toolbox in order to control and interact directly with TMS devices such as:
+* MagVenture
+* MagStim
+* BiStim
+* Rapid
+
+In addition, it can also trigger any stimulation devices that can receive a TTL input trigger. 
 
 Tags: `MEP` `EEG` `EMG` `EEGTMS` `TMS` `TACS` `TDCS` IOC, TEP, Motor Threshold, Motor Hotspot, rTMS, SRCurves, Input Output Curves, Stimulus Response Curves, Non-Invasive Brain Stimulation (NIBS), closed-loop Brain Stimulation, Brain State Dependent Brain Stimulation.
