@@ -7,7 +7,9 @@ This section is divided into following sub-sections:
 * Adding Input Devices (FieldTrip Buffer Controlled)
 * Summary
 ## Launching Hardware Configuration Panel
-A "Hardware Configuration" named button is available on the main menu of GUI. Clicking it would lead you towards the Hardware Configuration Panel which will look like a following figure.
+A "Hardware Configuration" named button is available on the main menu of GUI. Clicking it would lead you towards the 
+Hardware Configuration Panel which will look like a following figure.
+![](https://github.com/umair-hassan/BEST-Toolbox/blob/pre-release-0.1/Documentation/3.hardware_configuration_1.png)
 
 ## Adding Output Devices (Host PC Controlled)
 You can allow BEST Toolbox to use your host PC to control the stimulation devices (output devices). Use the following pairs of parameters in order to allow so:
@@ -18,6 +20,7 @@ You can allow BEST Toolbox to use your host PC to control the stimulation device
 1. Add Button: Click on the add button at the bottom and the device will be shown on the left list box
 
 The overall populated panel in this case would look like as shown in figure below.
+![](https://github.com/umair-hassan/BEST-Toolbox/blob/pre-release-0.1/Documentation/3.hardware_configuration_2.png)
 
 ## Adding Output Devices (BOSS Box Controlled)
 You can allow BEST Toolbox to use your BOSS Box to control the stimulation devices (output devices). Use the following pairs of parameters in order to allow so:
@@ -30,6 +33,7 @@ BOSS Box Input Port: Port number that is connecting the Boss Box trigger input t
 1. Add Button: Click on the add button at the bottom and the device will be shown on the left list box
 
 The overall populated panel in this case would look like as shown in figure below.
+![](https://github.com/umair-hassan/BEST-Toolbox/blob/pre-release-0.1/Documentation/3.hardware_configuration_3.png)
 
 ## Adding Input Devices (BOSS Box Controlled)
 You can allow BEST Toolbox to use your BOSS Box to take input from the recording system (input devices). Use the following pairs of parameters in order to allow so:
@@ -40,6 +44,8 @@ You can allow BEST Toolbox to use your BOSS Box to take input from the recording
 1. Add Button: Click on the add button at the bottom and the device will be shown on the left list box
 
 The overall populated panel in this case would look like as shown in figure below.
+![](https://github.com/umair-hassan/BEST-Toolbox/blob/pre-release-0.1/Documentation/3.hardware_configuration_4.png)
+
 
 ## Adding Input Devices (FieldTrip Buffer Controlled)
 You can allow BEST Toolbox to use your FieldTrip real-time Buffer to take input from the recording system (input devices). Use the following pairs of parameters in order to allow so:
@@ -54,4 +60,5 @@ You can allow BEST Toolbox to use your FieldTrip real-time Buffer to take input 
 1. Add Button: Click on the add button at the bottom and the device will be shown on the left list box
 
 The overall populated panel in this case would look like as shown in figure below.
+![](https://github.com/umair-hassan/BEST-Toolbox/blob/pre-release-0.1/Documentation/3.hardware_configuration_5.png)
 
