@@ -61,5 +61,9 @@ Then click on the + button on the right to the "Select Measure" field so that it
 
 any particular session.
 
+## Summary
+Once the Experiment, Subject Code, Sessions and Measures are populated the GUI will look like as following:
+![](https://github.com/umair-hassan/BEST-Toolbox/blob/pre-release-0.1/Documentation/getting_started_02.png)
+
 
 
