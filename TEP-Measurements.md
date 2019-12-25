@@ -3,12 +3,12 @@ TMS-evoked EEG Potentials (TEP) Measurements function of the BEST Toolbox, trigg
 ## Setting Stimulation Parameters
 1. Input Device: Select the input device using drop down menu from previously added devices
 1. Output Device: Select the output device using drop down menu from previously added devices
-1. Display EEG Channels: Type the channel name as a string in order to visualize its online results e.g. 'APBr'. Note that the channel name must resolve to the name in your streaming data
+1. Display EEG Channels: Type the channel name as a string in order to visualize its online results e.g. 'C3'. Note that the channel name must resolve to the name in your streaming data
 1. Stimulation Intensities: Row vector of stimulation intensities conditions e.g. [40 50 60 70 80]
 1. Trials per Condition: Total number of trials per condition , if its a scalar e.g. 100 , all stimulation intensity conditions are repeated at this rate but this can be a vector of varying no of trials but equal in size to that of stimulation intensities condition vector described above.
 1. Inter Trial Interval: ITI scalar, or a range in seconds e.g. 4 or [4 6]
-1. Pre-Post Stim Extract (ms): The lower and upper limit of EMG data to extract and save in the backend in ms
-1. Pre-Post Stim Plot (ms): The lower and upper limit of EMG data to plot online in ms
+1. Pre-Post Stim Extract (ms): The lower and upper limit of EEG data to extract and save in the backend in ms
+1. Pre-Post Stim Plot (ms): The lower and upper limit of EEG data to plot online in ms
 1. Y Axis Max/Min: Limites of plot's Y axis [Lower Upper] in micro-volts
 1. Font Size: Font size of annotations on plots
 
