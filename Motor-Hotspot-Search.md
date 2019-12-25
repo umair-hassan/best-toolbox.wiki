@@ -13,7 +13,7 @@ Motor Hotspot Search function of the BEST Toolbox, trigger the stimulating devic
 1. Font Size: Font size of annotations on plots
 1. Trial No for Mean MEP Amp: The no of last N trials to avg and annotate on plot
 
-## Starting the Protcol
+## Starting the Measurement
 To start a particularly filled measurement, just press the "Run" button. The measurement can be stopped, paused/unpaused and some of the editable parameters such as Font and YAxis limits can be updated on the runtime.
 
 An instance of the completed filled stimulation parameters panel is shown below.
