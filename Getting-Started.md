@@ -2,8 +2,8 @@
 This section is divided into following sections:
 * Launching BEST Toolbox
 * Adding Experiment & Subject
-* Adding Session
-* Adding Measurement
+* Adding Sessions
+* Adding Measurements
 * Summary
 
 ## Launching BEST Toolbox
