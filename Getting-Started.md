@@ -35,3 +35,31 @@ any particular session.
 
 -BEST Toolbox has integrated session management in its workflow. This reason behind this module of session management is to keep the data per subject as much consolidated as possible. For an instance, if an experiment requires the same subject to undergo through three different sessions (either on different days or different kind of interventions), then with this session management tool of BEST Toolbox, the data collection process would remain consolidated and would also facilitate the within subject analysis on the go. 
 
+## Adding Measurements
+In order to add the measurements (which are ineffective all the basic functions such as MEP measurement etc), just click on the drop-down menu next to the "Select Measure" text and then select any measurement or intervention you want to perform. Currently the available measures are:
+* Motor Hotspot Search
+* Motor Threshold Hunting
+* MEP Measurements
+* MEP Stimulus-Response Curve 
+* EEG triggered Stimulation
+* ERP Measurements
+* TEP Measurements
+* rTMS Interventions
+* resting-state EEG Analysis
+
+Then click on the + button on the right to the "Select Measure" field so that it will get entered in a listbox available below. 
+
+-Using the same procedure you can add as many sessions as required.
+
+-Right click on the sessions's list box would allow you to:
+* Delete 
+* Copy
+* Paste
+* Moveup
+* Movedown
+* Load Results (if previous results are available)
+
+any particular session.
+
+
+
